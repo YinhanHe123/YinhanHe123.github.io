@@ -27,6 +27,7 @@ I am a Ph.D. candidate in the [Department of Electrical and Computer Engineering
 
 News
 ------
+* Nov. 2026. Served as Area Chair for ACL.
 * Oct. 2026. Two papers accepted by IEEE Big Data.
 * Oct. 2026. Grateful to receive Wilson Bicentennial Graduate Fellowship. 
 * Sept. 2026. Two papers accepted by NeurIPS.
