@@ -77,8 +77,8 @@ News
 
 Industry Experiences
 ------
-* Sept. 2026 - Dec. 2026, PhD Intern, Google. Mentor: Dr. Kun Jin, Dr. Sihan Liu, Dr. James Harrison, Dr. Chen Song, Dr. Danfeng Guo
-* June 2026 - Aug. 2026, Research Scientist Intern, Meta. Mentor: Dr. Cassie Dong
+* Sept. 2026 - Dec. 2026, PhD Intern, Google. Mentor: Dr. [Kun Jin](https://www.linkedin.com/in/kun-jin-1426b1126/?locale=en), Dr. [Sihan Liu](https://lteins.github.io/), Dr. [James Harrison](https://www.linkedin.com/in/james-harrison-09161471/), Dr. [Chen Song](https://www.linkedin.com/in/sctracy03/), Dr. [Danfeng Guo](https://scholar.google.com/citations?user=fs_HCRsAAAAJ&hl=en)
+* June 2026 - Aug. 2026, Research Scientist Intern, Meta. Mentor: Dr. [Cassie Dong](https://www.linkedin.com/in/qiuxiang-dong/)
 * Feb 2026 – May. 2026, Research Intern, Snap. Mentor: Dr. [Donald Loveland](https://www.donaldloveland.com/), Dr. [Liam Collins](https://liamgcollins.github.io/) and Dr. [Neil Shah](https://nshah.net/).
 * May 2025 – Aug. 2025, PhD AI/ML Engineering Intern - NLP/LLM, LinkedIn. Mentor: Dr. [Lin Su](https://www.linkedin.com/in/lin-su-991bb463/) and Dr. [Xiaoqing Wang](https://www.linkedin.com/in/xiaoqing-wang-63812139/).
 
