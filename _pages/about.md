@@ -14,7 +14,7 @@ I am a Ph.D. candidate in the [Department of Electrical and Computer Engineering
 
 <span style="color:red">**\[Open for Jobs\]:**</span> I'm currently looking for full time research/engineering roles starting summer 2027, please feel free to reach out! [email me](mailto:nee7ne@virginia.edu).
 
-**Research Summary:** My current research interest mainly lies in large language models, agentic systems, ML Explainability & Interpretability. I have published conference and journal papers in top venues [[see full list]](https://scholar.google.com/citations?user=SMHk6PMAAAAJ&hl=en):
+**Research Summary:** My current research interest mainly lies in large language models, agentic systems, and ML Explainability & Interpretability. I have published conference and journal papers in top venues [[see full list]](https://scholar.google.com/citations?user=SMHk6PMAAAAJ&hl=en):
 
 * **Large Language Models:** Post-training, Chain-of-thought, In-context Learning, etc;
 * **Agentic System:** Agentic long-horizon memory mechanism, etc;
