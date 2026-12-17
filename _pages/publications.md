@@ -29,7 +29,7 @@ Kavana Venkatesh, **Yinhan He**, Jundong Li, Jiaming Cui
 ## Conference Publications
 ### 2027
 1. A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems [[PDF]](https://yinhanhe123.github.io//publications/) [[Code]](https://yinhanhe123.github.io//publications/) [[Slides]](https://yinhanhe123.github.io//publications/)<br>
-**Yinhan He**, Cassie Dong, Wendy Zheng, Zaiyi Zheng, Lifeng Wang, Renjie Song, Daqi Pei, Zexin Zhuang, Jin Zhu, Ziliu Li, Liang Wu, Jundong Li (corresponding), Santanu Kolay, Vivek Bitla, Zhen Chen, Sandeep Pandey, Luke Simon (**ICLR 2027**)
+**Yinhan He**, Cassie Dong, Wendy Zheng, Zaiyi Zheng, Lifeng Wang, Renjie Song, Daqi Pei, Zexin Zhuang, Jin Zhu, Ziliu Li, Liang Wu, Jundong Li (*corresponding*), Santanu Kolay, Vivek Bitla, Zhen Chen, Sandeep Pandey, Luke Simon (**ICLR 2027**)
 
 2. How Does Reasoning Become Implicit? Uncovering the Dynamics of Chain-of-Thought Internalization [[PDF]](https://yinhanhe123.github.io//publications/) [[Code]](https://yinhanhe123.github.io//publications/) [[Slides]](https://yinhanhe123.github.io//publications/)<br> 
 Tianyi Zhao, **Yinhan He**, Wendy Zheng, Chen Chen (**ICLR 2027**)
