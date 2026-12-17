@@ -27,6 +27,13 @@ Kavana Venkatesh, **Yinhan He**, Jundong Li, Jiaming Cui
 **Yinhan He**, Liam Collins, Bhuvesh Kumar, Jundong Li, Neil Shah, Donald Loveland
 
 ## Conference Publications
+### 2027
+1. A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems [[PDF]](https://yinhanhe123.github.io//publications/) [[Code]](https://yinhanhe123.github.io//publications/) [[Slides]](https://yinhanhe123.github.io//publications/)<br>
+**Yinhan He**, Cassie Dong, Wendy Zheng, Zaiyi Zheng, Lifeng Wang, Renjie Song, Daqi Pei, Zexin Zhuang, Jin Zhu, Ziliu Li, Liang Wu, Jundong Li (corresponding author), Santanu Kolay, Vivek Bitla, Zhen Chen, Sandeep Pandey, Luke Simon
+
+2. How Does Reasoning Become Implicit? Uncovering the Dynamics of Chain-of-Thought Internalization [[PDF]](https://yinhanhe123.github.io//publications/) [[Code]](https://yinhanhe123.github.io//publications/) [[Slides]](https://yinhanhe123.github.io//publications/)<br>
+Tianyi Zhao, **Yinhan He**, Wendy Zheng, Chen Chen
+
 ### 2026
 
 1. Learning to Bound Spill-over Effect under Structural Uncertainty [[PDF]](https://yinhanhe123.github.io//publications/) [[Code]](https://yinhanhe123.github.io//publications/) [[Slides]](https://yinhanhe123.github.io//publications/)<br>
